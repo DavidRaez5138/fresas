@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pagina web oficial de GALAXIA, donde encontrarás las mejores fresas con crema, waffles, donas y más." />
+    <meta name="keywords" content="fresas con crema, postres, waffles, donas, dulces, GALAXIA, fresas frescas, productos dulces" />
+    <meta name="author" content="DAVID RAEZ" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:title" content="GALAXIA - Fresas con Crema y Más"/>
+    <meta property="og:description" content="Disfruta de la combinación perfecta de frescura y dulzura con nuestros postres de GALAXIA." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://GALAXIA.com" />
+    <meta property="og:image" content="https://GALAXIA.com/img/og-image.jpg" />
+
+    <link rel="canonical" href="https://GALAXIA.com" />
+    <link rel="icon" type="image/x-icon" href="/img/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+    
+    <link rel="stylesheet" href="/css/estilos.css" />
+    <title>Galaxia | Fresas con Crema y Postres Deliciosos</title>
+</head>
+
+<body>
+    <div class="portfolio">
+        <header class="header">
+            <div class="header__container">
+                <div class="header__logo">
+                    <a href="/html/index.html">
+                        <img src="/img/logo.png" alt="Logo de GALAXIA" class="image-radius" width="50" height="50" />
+                    </a>
+                    <h3>GALAXIA</h3>
+                </div>
+
+                <input type="checkbox" id="menu-toggle" class="header__menu-toggle" aria-controls="main-nav" aria-expanded="false" />
+                <label for="menu-toggle" class="header__menu-button" aria-label="Abrir menú de navegación">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+
+                <nav class="nav" id="main-nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#inicio" class="nav__link nav__link--active">Inicio</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#nosotros" class="nav__link">Nosotros</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#producto" class="nav__link">Productos</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#ubicacion" class="nav__link">Ubicacion</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#testimonios" class="nav__link">Testimonios</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#pedir" class="nav__link">Pedido</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="/html/contacto.html" class="nav__link">Contacto</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section id="inicio" class="hero">
+                <div class="container">
+                    <div class="hero-content">
+                        <h2>La Combinación Perfecta de Frescura y Dulzura</h2>
+                        <p>Disfruta de nuestras exquisitas fresas frescas, cuidadosamente seleccionadas y bañadas en una suave y cremosa delicia. ¡Un postre irresistible para cualquier momento!</p>
+                        <a href="#producto" class="btn">Ver Nuestros Productos</a>
+                    </div>
+                    <div class="hero-image">
+                        <video src="/img/ricas_fresas.mp4" autoplay muted loop playsinline width="500" height="300" title="Video de ricas fresas con crema"></video>
+                    </div>
+                </div>
+            </section>
+            <section id="nosotros" class="section-sobre-nosotros">
+                <div class="container">
+                    <div class="nosotros-content">
+                        <h2>Nuestra Historia</h2>
+                        <img src="/img/logo.png" alt="Logo de GALAXIA" class="image-nosotros" width="100" height="100" />
+                        <p>En GALAXIA, nuestra pasión es crear postres que deleiten a la gente. Todo comenzó con una simple idea: llevar la frescura y dulzura de las fresas a otro nivel. Usamos solo ingredientes de la más alta calidad y seguimos una receta familiar que nos permite ofrecer un sabor único y una experiencia inigualable.</p>
+                        <p>Desde nuestros inicios, nos hemos dedicado a perfeccionar cada postre, desde la clásica fresa con crema hasta nuestros crujientes waffles y esponjosas donas. Creemos que cada bocado debe ser una celebración. ¡Gracias por ser parte de nuestra historia!</p>
+                    </div>
+                </div>
+            </section>
+            <br><br>
+
+            <section id="producto" class="section-producto">
+                <div class="container">
+                    <h2>🍓 Nuestro Secreto de Sabor 🍓</h2>
+                    <div class="features-grid">
+                        <article class="feature-item">
+                            <a href="/fresas.html">
+                                <figure>
+                                    <img src="/img/fresa.jpg" alt="Fresas frescas con crema" width="150" height="150" class="image-radius">
+                                </figure>
+                                <h3>Fresas Frescas</h3>
+                            </a>
+                            <p>Solo utilizamos las fresas más frescas y maduras, cosechadas en su punto justo para garantizar el mejor sabor.</p>
+                        </article>
+                        
+                        <article class="feature-item">
+                            <figure>
+                                <img src="/img/jarabes.jpg" alt="Jarabes y cremas especiales" width="150" height="150" class="image-radius">
+                            </figure>
+                            <h3>Jarabes y Cremas</h3>
+                            <p>Nuestras cremas y jaleas son preparadas con una receta especial, ligera y con el dulzor perfecto para complementar la acidez de la fresa.</p>
+                        </article>
+                        
+                        <article class="feature-item">
+                            <figure>
+                                <img src="/img/toppings.png" alt="Variedad de toppings para postres" width="150" height="150" class="image-radius">
+                            </figure>
+                            <h3>Variedad de Toppings</h3>
+                            <p>Personaliza tu postre con chocolate, granola, frutos secos, galletas y más. ¡Las posibilidades son infinitas!</p>
+                        </article>
+                        
+                        <article class="feature-item">
+                            <a href="/wafles.html">
+                                <figure>
+                                    <img src="/img/wafles.png" alt="Wafles con fresas y crema" width="150" height="150" class="image-radius">
+                                </figure>
+                                <h3>Waffles</h3>
+                            </a>
+                            <p>Disfruta de nuestros crujientes waffles, perfectos para combinar con nuestras fresas, cremas y toppings.</p>
+                        </article>
+                        
+                        <article class="feature-item">
+                            <figure>
+                                <img src="/img/donas.png" alt="Donas glaseadas con fresas" width="150" height="150" class="image-radius">
+                            </figure>
+                            <h3>Donas</h3>
+                            <p>Prueba nuestras donas esponjosas y deliciosas, ideales para acompañar tu postre o disfrutar solas.</p>
+                        </article>
+                    </div>
+                    
+                    <a href="/img/Carta.pdf" target="_blank" class="card" aria-label="Ver nuestra carta en PDF">
+                        VER CARTA <i class="ti ti-file-text"></i>
+                    </a>
+                </div>
+            </section>
+            
+            <section id="testimonios" class="section-testimonios">
+                <div class="container">
+                    <h2>Lo que dicen nuestros clientes</h2>
+                    <div class="testimonios-grid">
+                        <article class="testimonio-item">
+                            <img src="/img/priscila.jpg" alt="Foto de Cliente 1" width="80" height="80" class="image-radius">
+                            <blockquote>
+                                "¡Las fresas con crema son las mejores que he probado! La crema es ligera y el sabor de las fresas es increíblemente fresco. ¡Definitivamente volveré!"
+                            </blockquote>
+                            <cite>- Priscilla Dueñas</cite>
+                        </article>
+                        <article class="testimonio-item">
+                            <img src="/img/luciana.jpg" alt="Foto de Cliente 2" width="80" height="80" class="image-radius">
+                            <blockquote>
+                                "Me encanta la variedad de toppings. Pude personalizar mi waffle a mi gusto y estaba delicioso. ¡Excelente servicio y calidad!. Recomendado las mejores fresas con crema de campoy 😋"
+                            </blockquote>
+                            <cite>- Luciana Reategui Campos</cite>
+                        </article>
+                        <article class="testimonio-item">
+                            <img src="/img/jimena.jpg" alt="Foto de Cliente 3" width="80" height="80" class="image-radius">
+                            <blockquote>
+                                "Un lugar acogedor y con los postres más ricos. Las donas son una maravilla, super esponjosas. ¡Recomendado al 100%!"
+                            </blockquote>
+                            <cite>- Jimena Ayquipa Chavin</cite>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <br><br>
+            
+            <br><br>
+            <section id="pedir" class="cta">
+                    <div class="container">
+                        <div class="cta-content">
+                            <h3>¿Listo para probar el mejor postre?</h3>
+                            <p>Visítanos hoy y déjate llevar por el sabor único de nuestras fresas con crema, waffles y donas.</p>
+                            <a href="/html/contacto.html" class="btn btn-primary">¡Haz tu pedido ahora!</a>
+                        </div>
+                    </div>
+            </section>
+            <br><br>
+            <section id="ubicación" class="section-contacto">
+                
+                <div class="container-mapa">
+                    <h2>Encuéntranos</h2>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d670.1944293774231!2d-76.96849016509721!3d-12.024055992805367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c5ebc5eeda69%3A0xf90adf28dd05805!2sAv.%20S.%20Mart%C3%ADn%20112%2C%20Lima%2015457!5e0!3m2!1ses-419!2spe!4v1754123803375!5m2!1ses-419!2spe" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                            width="100%" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Mapa de la ubicación de Galaxia"></iframe>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__container">
+                <div class="footer__social">
+                    <a href="https://www.linkedin.com/in/david-raez-9a07281aa/" class="social-link"
+                        aria-label="Enlace a LinkedIn de David-Raez" target="_blank">
+                        <i class="ti ti-brand-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/David-Raez" class="social-link"
+                        aria-label="Enlace a GitHub de David-Raez" target="_blank">
+                        <i class="ti ti-brand-github"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61564770502509" class="social-link"
+                        aria-label="Enlace a Facebook de Galaxia" target="_blank">
+                        <i class="ti ti-brand-facebook"></i>
+                    </a>
+                    <a href="https://www.instagram.com/Galaxia.pe" class="social-link"
+                        aria-label="Enlace a Instagram de Galaxia" target="_blank">
+                        <i class="ti ti-brand-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@galaxia.pe" class="social-link"
+                        aria-label="Enlace a Instagram de Galaxia" target="_blank"><i class="ti ti-brand-tiktok"></i></a>
+                </div>
+                <p class="footer__text">
+                    © 2025 David Raez Urbano. Todos los derechos reservados.
+                    Desarrollado con ❤️ y muchas tazas de café ☕ y fresas con crema 🍓
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
